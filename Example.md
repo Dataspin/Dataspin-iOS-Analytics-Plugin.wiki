@@ -1,6 +1,6 @@
+```swift
 import DataspinSDK
 
-```swift
 class ViewController: UIViewController {
     override func viewDidLoad() {
         super.viewDidLoad()
