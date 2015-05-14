@@ -28,7 +28,7 @@ class ViewController: UIViewController {
         // Dispose of any resources that can be recreated.
     }
     
-    void StartSession() {
+    func StartSession() {
     	DataspinManager.Instance.StartSession() { (error) in
             if(error == nil) {
                 // Session started!
