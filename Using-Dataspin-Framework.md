@@ -1,12 +1,13 @@
 The Dataspin Analytics SDK is broken up into two core sections and will get you up and running with a fully working Dataspin integration:
 
-* [Requests](https://github.com/Dataspin/Dataspin-iOS-Analytics-Plugin/wiki/Using-Dataspin-Analytics-SDK#requests) - sending data to server
-    + [Register User] (https://github.com/Dataspin/Dataspin-iOS-Analytics-Plugin/wiki/Using-Dataspin-Analytics-SDK#register-user)
-    + [Register Device] (https://github.com/Dataspin/Dataspin-iOS-Analytics-Plugin/wiki/Using-Dataspin-Analytics-SDK#register-device)
-    + [NEW! Register User and Device] (https://github.com/Dataspin/Dataspin-iOS-Analytics-Plugin/wiki/Using-Dataspin-Analytics-SDK#register-user-and-device)
-    + [Start Session] (https://github.com/Dataspin/Dataspin-iOS-Analytics-Plugin/wiki/Using-Dataspin-Analytics-SDK#start-session)
-    + [Register Custom Event] (https://github.com/Dataspin/Dataspin-iOS-Analytics-Plugin/wiki/Using-Dataspin-Analytics-SDK#register-custom-event)
-    + [Purchase Item] (https://github.com/Dataspin/Dataspin-iOS-Analytics-Plugin/wiki/Using-Dataspin-Analytics-SDK#purchase-item)
+* [Requests](https://github.com/Dataspin/Dataspin-iOS-Analytics-Plugin/wiki/Using-Dataspin-Framework#requests) - sending data to server
+    + [Register User] (https://github.com/Dataspin/Dataspin-iOS-Analytics-Plugin/wiki/Using-Dataspin-Framework#register-user)
+    + [Register Device] (https://github.com/Dataspin/Dataspin-iOS-Analytics-Plugin/wiki/Using-Dataspin-Framework#register-device)
+    + [Start Session] (https://github.com/Dataspin/Dataspin-iOS-Analytics-Plugin/wiki/Using-Dataspin-Framework#start-session)
+    + [End Session] (https://github.com/Dataspin/Dataspin-iOS-Analytics-Plugin/wiki/Using-Dataspin-Framework#end-session)
+    + [Register Custom Event] (https://github.com/Dataspin/Dataspin-iOS-Analytics-Plugin/wiki/Using-Dataspin-Framework#register-custom-event)
+    + [Get Items] (https://github.com/Dataspin/Dataspin-iOS-Analytics-Plugin/wiki/Using-Dataspin-Framework#get-items)
+    + [Purchase Item] (https://github.com/Dataspin/Dataspin-iOS-Analytics-Plugin/wiki/Using-Dataspin-Framework#purchase-item)
 
 ***
 
