@@ -35,48 +35,49 @@ Initializes Dataspin library and starts Dataspin service. It is necessary to cal
 
 
 #####Register User
-`RegisterUser(userName: nameLabel.text!, surname: surnameLabel.text!, email: emailLabel.text!, facebookId: facebookIdLabel.text!, gamecenterId: gamecenterIdLabel.text!, forceUpdate: forceUpdateSwitch.on)`
+`RegisterUser(userName: String?=nil, surname: String?=nil, email: String?=nil, facebookId: String?=nil, gamecenterId: String?=nil, forceUpdate: Bool?=false, completion: ((error: NSError?) -> Void))`
 
 Registers a user, all parameters are optional. With `forceUpdate` you choose whether to update current user data or create a new user.  
 
 ***
 
 #####Register Device
-`RegisterDevice(string notification_id = "", string ad_id = "")`
+`RegisterDevice(applePushNotificationsToken: String?=nil, advertisingId: String?=nil,completion: ((error: NSError?) -> Void))`
 
-Registers a device, the `notification_id` parameter is optional and stands for Google Cloud Messaging id, Apple Push Token or whatever is responsible for sending push notifications.
-
-***
-
-#####Register User and Device
-`RegisterUserAndDevice(string name = "", string surname = "", string email = "", string google_plus_id = "", string facebook_id = "", string gamecenter_id = "", string notification_id = "", string ad_id = "")`
-
-Registers user and device both at once, all parameters are optional.
+Registers a device, the `apnTokenLabel.text ` parameter is optional and stands for Apple Push Notification token id.
 
 ***
 
 #####Start Session
-`StartSession()`
+`StartSession(completion: ((error: NSError?) -> Void))`
 
 Starts session.
 
 ***
 
+
+#####End Session
+`EndSession(completion: ((error: NSError?) -> Void))`
+
+End session.
+
+***
+
 #####Register Custom Event
-`RegisterCustomEvent(string custom_event, string extraData = null)`
+`RegisterEvent(customEvent : String, extraData: String? = nil, completion: ((error: NSError?) -> Void))`
 
 Sends info about any action taken by user. The `custom_event` parameter is mandatory and you should fill out this field with event internal id. The `extraData` parameter is optional and if sent, should be in the json format. We recommend creating a generic Dictionary and parsing it with MiniJSON.
 
 ***
 
 #####Purchase Item
-`PurchaseItem(string item_name, int amount = 1)`
+`PurchaseItem(itemId: String, completion: ((error: NSError?) -> Void))`
 
 Purchases a desired item. The `item_name ` parameter is mandatory and should be the same as item name. `Amount` is optional, use it when user buys more than one item at the same time, default is 1.
 
 ***
 
 #####Get Items
-`GetItems()`
+`GetItems(completion: ((items: [Item], error: NSError?) -> Void))`
 
-Starts request for the list of all items available on Dataspin. When data is received, event `<List<DataspinItem>> OnItemsRetrieved` will be fired.
+Starts request for the list of all items available on Dataspin. Returns list of Items.
